@@ -1,5 +1,3 @@
-# TMUX Manpage
-
 ## NAME
 `tmux` - terminal multiplexer
 
